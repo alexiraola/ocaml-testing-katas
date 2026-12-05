@@ -1,0 +1,17 @@
+(lang dune 3.8)
+
+(name fizzbuzz)
+
+(version 0.1.0)
+
+(generate_opam_files true)
+
+(package
+ (name fizzbuzz)
+ (synopsis "Kata FizzBuzz en OCaml")
+ (description
+  "Esqueleto de la kata FizzBuzz: API principal, CLI y tests con Alcotest.")
+ (depends
+  (ocaml
+   (>= 4.14))
+  (alcotest :with-test)))
