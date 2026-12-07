@@ -1,0 +1,13 @@
+(lang dune 3.25)
+
+(name kata-camelcase-converter)
+
+(generate_opam_files true)
+
+(package
+ (name kata-camelcase-converter)
+ (synopsis "A short synopsis")
+ (description "A longer description")
+ (depends 
+  ocaml
+  (alcotest :with-test)))

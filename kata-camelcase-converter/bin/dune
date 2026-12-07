@@ -1,0 +1,4 @@
+(executable
+ (public_name camelcase-converter)
+ (name main)
+ (libraries camelcase_converter))
