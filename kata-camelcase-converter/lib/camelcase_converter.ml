@@ -1,15 +1,18 @@
-let convert s = 
-  let separators = [" "; "-"; "_"] in
-  let normalize_separators text = List.fold_left
-    (fun acc sep -> String.replace_all ~sub:sep ~by:"-" acc) 
-    s 
-    separators in
-  let split_words text = String.split_all ~sep:"-" text in
-  let words = split_words (normalize_separators s) in
-  let capitalize word = String.mapi (fun i c -> if i = 0 then Char.uppercase_ascii c else c) word in 
+let replace_separator text sep = String.replace_all ~sub:sep ~by:"-" text
 
-  let camelcase_words = List.map 
-    (fun word -> capitalize word)
-    words in
+let normalize_separators text = List.fold_left
+  replace_separator
+  text 
+  [" "; "-"; "_"]
 
-  String.concat "" camelcase_words
+let split_words text = String.split_all ~sep:"-" text
+
+let capitalize word = 
+  String.mapi 
+    (fun i c -> if i = 0 then Char.uppercase_ascii c else c) 
+  word
+
+let convert s = normalize_separators s 
+  |> split_words
+  |> List.map capitalize
+  |> String.concat ""

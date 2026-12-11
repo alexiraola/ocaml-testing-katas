@@ -15,6 +15,7 @@ let () =
             "Two Uppercase words separated with whitespace return words without whitespace"
             "Foo Bar" "FooBar";
           case "Separated by - or _" "Foo_Bar-Foo" "FooBarFoo";
-          case "lowercase word converts to uppercase" "foo" "Foo";
+          case "Lowercase word converts to uppercase" "foo" "Foo";
+          case "For lowercase words with separators, each word is transformed and joined" "foo_bar foo-bar" "FooBarFooBar"
         ] );
     ]

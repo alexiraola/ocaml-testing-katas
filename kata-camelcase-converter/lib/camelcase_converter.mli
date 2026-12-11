@@ -1,0 +1,1 @@
+val convert : string -> string
