@@ -20,5 +20,8 @@ let () =
       ( "ignores non numeric",
         [
           case "Non numeric example 1" "a" 0;
+          case "Non numeric example 2" "1,a" 1;
+          case "Non numeric example 3" "1,a,2" 3;
+          case "Non numeric example 3" "1a,2" 2;
         ] );
     ]
