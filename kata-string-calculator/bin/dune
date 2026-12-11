@@ -1,0 +1,4 @@
+(executable
+ (public_name kata-string-calculator)
+ (name main)
+ (libraries string_calculator))

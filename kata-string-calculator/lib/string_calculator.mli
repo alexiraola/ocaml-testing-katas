@@ -1,0 +1,1 @@
+val calculate : string -> int

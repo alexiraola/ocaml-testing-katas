@@ -1,0 +1,15 @@
+let check_int = Alcotest.(check int)
+
+let case name input expected =
+  Alcotest.test_case name `Quick (fun () ->
+      check_int name expected (String_calculator.calculate input))
+
+let () =
+  Alcotest.run "String calculator"
+    [
+      ( "calculate",
+        [
+          case "empty or null returns 0" "" 0;
+          case "String with one number returns the number" "1" 1;
+        ] );
+    ]
