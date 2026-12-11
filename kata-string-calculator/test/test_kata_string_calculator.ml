@@ -11,5 +11,6 @@ let () =
         [
           case "empty or null returns 0" "" 0;
           case "String with one number returns the number" "1" 1;
+          case "Numbers separated by comma are summed" "1,2,3" 6;
         ] );
     ]
