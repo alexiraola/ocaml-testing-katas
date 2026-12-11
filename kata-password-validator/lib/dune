@@ -1,0 +1,2 @@
+(library
+ (name kata_password_validator))

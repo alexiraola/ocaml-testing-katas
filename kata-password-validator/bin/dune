@@ -1,0 +1,4 @@
+(executable
+ (public_name kata-password-validator)
+ (name main)
+ (libraries kata_password_validator))
