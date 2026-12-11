@@ -1,0 +1,4 @@
+(executable
+ (public_name kata-fibonacci)
+ (name main)
+ (libraries kata_fibonacci))
