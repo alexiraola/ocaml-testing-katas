@@ -24,8 +24,5 @@ let () =
           case "Non numeric example 3" "1,a,2" 3;
           case "Non numeric example 3" "1a,2" 2;
         ] );
-      ( "custom separator",
-        [
-          case "Accepts custom separator" "//#/3#2" 5;
-        ] );
+      ("custom separator", [ case "Accepts custom separator" "//#/3#2" 5 ]);
     ]
